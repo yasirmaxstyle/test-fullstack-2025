@@ -2,7 +2,7 @@ package utils
 
 func factorial(n int) int {
 	result := 1
-	for i := 1; i < n; i++ {
+	for i := 1; i <= n; i++ {
 		result = result * i
 	}
 	return result
@@ -10,7 +10,7 @@ func factorial(n int) int {
 
 func powerOfTwo(n int) int {
 	result := 1
-	for i := 1; i < n; i++ {
+	for range n {
 		result = result * 2
 	}
 	return result
