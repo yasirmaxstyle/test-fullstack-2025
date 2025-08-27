@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"test-fullstack-2025/controller"
 	"test-fullstack-2025/models"
 	"test-fullstack-2025/router"
@@ -17,6 +18,11 @@ func main() {
 	controller.NewUserController(userService)
 
 	router.Router(app)
+
+	// factorial test
+	for i := 0; i <= 10; i++ {
+		fmt.Println("f(", i, ") =", utils.F(i))
+	}
 
 	app.Listen(":8080")
 }
